@@ -22,7 +22,9 @@ With all the electronics removed, a simpler architecture was implemented. The ma
 
 ### Motors and drive
 
-The model of the motors used in the Pioneer 2Dx is [GM9236S019-R1](GM9236S019.pdf).  Their reference voltage is 12V and and their stall current 16.9A. However, the firmware of the motor driver was adjusted to limit 3A per motor so the current should not be near the stall current. Since the motors have quadrature encoders, the drive that has been selected to read directly the encoders. All the requirements lead to chose the [RoboClaw 2x30A Motor Controller](https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html). The  [RoboClaw 2x15A Motor Controller]([RoboClaw 2x15A Motor Controller (basicmicro.com)](https://www.basicmicro.com/RoboClaw-2x15A-Motor-Controller_p_10.html)) could have been an adequate choice with the current limitation but components shortage force used to buy the more powerful one.
+The model of the motors used in the Pioneer 2Dx is [GM9236S019-R1](GM9236S019.pdf).  Their reference voltage is 12V and and their stall current 16.9A. However, the firmware of the motor driver was adjusted to limit 12.5 per motor and the motor acceleration is limited by ROS to 0.6m/s^2 . Since the motors have quadrature encoders, the drive that has been selected to read directly the encoders. All the requirements lead to chose the [RoboClaw 2x30A Motor Controller](https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html). The  [RoboClaw 2x15A Motor Controller]([RoboClaw 2x15A Motor Controller (basicmicro.com)](https://www.basicmicro.com/RoboClaw-2x15A-Motor-Controller_p_10.html)) could have been an adequate choice with the current limitation but components shortage force used to buy the more powerful one.
+
+Before using the Roboclaw, it must be configured. To do this, follow the instructions on the page [Roboclaw setup](Setup-the-Roboclaw.md).
 
 ### Power distribution and source
 
