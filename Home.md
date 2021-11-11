@@ -16,7 +16,9 @@ The first step is to removed all the internal electronics and battery keeping on
 
 With all the electronics removed, a simpler architecture was implemented. The main goal of the electrical design was to regulate and distribute power to all the needed sensors of the robot, to the main computer which is a Raspberry Pi 4, to the motors and to the HiveBoard and BeeBoard designed by the team. The sensors include a A2M8 RPLidar for mapping and obstacle detection and a D400 series Realsense camera. The circuit diagram is shown below:
 
-![](.images/electrical_diagram.png)
+![image](.images/electrical_diagram.png)
+
+
 
 
 
